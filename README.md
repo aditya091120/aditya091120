@@ -58,24 +58,25 @@
 
 ## 🚀 Featured Projects
 
+### 🛡️ AI-Powered Phishing Detection & Prevention Platform
+
+An AI-powered cybersecurity platform that detects malicious URLs using Machine Learning and helps users identify potential online threats.
+
+**Tech:** React, Tailwind CSS, Python, FastAPI, Scikit-learn, JavaScript, Machine Learning, Groq API
+
 ### 📚 StudyNotion — EdTech Platform
 
 A full-stack educational platform with authentication, course management, payment integration and media uploads.
 
-**Tech:** React, Node.js, Express, MongoDB, JWT, Razorpay, Cloudinary
+**Tech:** React, Node.js, Express, MongoDB, Redux Toolkit, JWT, Razorpay, Cloudinary
 
-### 🩸 Blood Bank Management System
+### ✍️ Blogify — Blogging Platform
 
-A web application for managing blood bank operations, inventory and related workflows.
+A full-stack blogging application that allows users to create, manage, update and explore blog posts with a simple and user-friendly interface.
 
-**Tech:** React, Vite, Node.js, Express, MongoDB
+**Tech:** Node.js, Express.js, MongoDB, Mongoose, EJS, Bootstrap, JavaScript
 
-### 🎬 Netflix Clone
-
-A movie browsing application featuring movie data fetched through the TMDB API.
-
-**Tech:** React, JavaScript, TMDB API, React Router
-
+---
 ---
 
 ## 📈 GitHub Contribution Calendar
